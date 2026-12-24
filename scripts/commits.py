@@ -20,22 +20,25 @@ for day in weeks:
     counts.append(result['total_count'])
     print(day, end, counts[-1], flush=True)
 
-svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="348" viewBox="0 0 1080 348">
-<title>{sum(counts)} public commits in eight weeks ending {end:%d %b %Y}</title>
-<defs><linearGradient id="energy" x2="0" y2="1"><stop stop-color="#87eeff"/><stop offset="1" stop-color="#086287"/></linearGradient></defs>
-<rect x="1" y="1" width="1078" height="346" rx="2" fill="#100e13" stroke="#8b351c"/>
-<path d="M0 0H356l-12 10H0ZM1080 348H776l12-10h292Z" fill="#ae1914"/>
-<path d="M360 5h118M768 343H650" stroke="#efad51" stroke-width="3"/>
-<g font-family="Arial,sans-serif" fill="#ffe2a4">
-<text x="48" y="62" font-size="37" font-weight="bold">{sum(counts):,} PUBLIC COMMITS</text>
-<text x="1030" y="60" font-size="23" text-anchor="end" fill="#87eeff">8 weeks ending {end:%d %b %Y} ↗</text>
-<path d="M48 284H1032M48 211H1032M48 138H1032" stroke="#412226"/>
-<g text-anchor="middle">''']
-for i, (day, n) in enumerate(zip(weeks, counts)):
-    x = 109 + 123*i
-    h = round(146*n/max(1, max(counts)))
-    svg.append(f'''<rect x="{x-38}" y="{284-h}" width="76" height="{h}" rx="1" fill="url(#energy)"/>
-<text x="{x}" y="{270-h}" font-size="26" font-weight="bold">{n}</text>
-<text x="{x}" y="321" fill="#dee7ec" font-size="22">{day:%d %b}</text>''')
-svg.append('</g></g></svg>')
+points = [(358 + 94*i, 208 - round(130*n/max(1,max(counts)))) for i,n in enumerate(counts)]
+line = ' '.join(f'{x},{y}' for x,y in points)
+svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="282" viewBox="0 0 1080 282">
+<title>{sum(counts)} public commits over eight weeks ending {end:%d %b %Y}</title>
+<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#e03850" stop-opacity=".52"/><stop offset="1" stop-color="#e03850" stop-opacity=".03"/></linearGradient></defs>
+<rect width="1080" height="282" fill="#091930"/>
+<path d="M0 0h297v282H0Z" fill="#11294a"/>
+<path d="M0 0H297M0 282H297" stroke="#c82341" stroke-width="18"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#fff1d8">
+<text x="148" y="59" font-weight="bold" font-size="21" letter-spacing="2">PUBLIC COMMITS</text>
+<text x="148" y="154" font-size="{min(92,350//len(f'{sum(counts):,}'))}" font-weight="900">{sum(counts):,}</text>
+<text x="148" y="202" font-size="22" fill="#c1d5ee">8 weeks ending</text>
+<text x="148" y="232" font-size="23" font-weight="bold">{end:%d %b %Y}</text>
+<path d="M339 78H1035M339 143H1035M339 208H1035" stroke="#345071" stroke-dasharray="5 5"/>
+<polygon points="358,215 {line} 1016,215" fill="url(#area)"/>
+<polyline points="{line}" fill="none" stroke="#ff5264" stroke-linejoin="round" stroke-width="5"/>''']
+for day,n,(x,y) in zip(weeks, counts, points):
+    svg.append(f'''<circle cx="{x}" cy="{y}" r="8" fill="#fff1d8" stroke="#ba1b39" stroke-width="4"/>
+<text x="{x}" y="{y-21}" font-size="25" font-weight="bold">{n}</text>
+<text x="{x}" y="252" fill="#c1d5ee" font-size="21">{day:%d %b}</text>''')
+svg.append('</g></svg>')
 Path('assets/commits.svg').write_text('\n'.join(svg) + '\n')

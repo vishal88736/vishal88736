@@ -13,6 +13,8 @@ I study **Data Science & AI at IIIT Naya Raipur**. I build tools that give peopl
   <a href="https://github.com/vishal88736?tab=repositories&amp;language=typescript">TypeScript</a>
 </p>
 
+<a href="https://github.com/search?q=author%3Avishal88736+is%3Apublic&amp;type=commits&amp;s=committer-date&amp;o=desc"><img src="assets/commits.svg" width="100%" alt="Weekly public commits over the last eight complete weeks. Open my public commit history."></a>
+
 <details>
 <summary><strong>My toolkit</strong></summary>
 

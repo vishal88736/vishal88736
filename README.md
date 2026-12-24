@@ -1,9 +1,14 @@
-<img src="assets/orbit.svg" width="100%" alt="Vishal Agrawal · AI systems and GPU computing">
+<img src="assets/reactor.svg" width="100%" alt="Vishal Agrawal · AI systems and GPU computing">
 
-I study **Data Science & AI at IIIT Naya Raipur**. I build tools that give people control over AI assistants and write GPU kernels to run models on my laptop. I’ve also earned a **Kaggle bronze medal**.
+<p align="center"><strong>Data Science &amp; AI · IIIT Naya Raipur</strong> &nbsp; / &nbsp; Kaggle Bronze Medalist</p>
+<p align="center">I build AI assistants you can control and write GPU kernels to run models on my laptop.</p>
 
 <a href="https://github.com/vishal88736?tab=repositories"><img src="assets/browse.svg" width="100%" alt="Browse all repositories ↗"></a>
 
+<a href="https://github.com/search?q=author%3Avishal88736+is%3Apublic&amp;type=commits&amp;s=committer-date&amp;o=desc"><img src="assets/commits.svg" width="100%" alt="Weekly public commits over the last eight complete weeks. Open my public commit history."></a>
+
+<details>
+<summary><strong>Browse by language</strong></summary>
 <p align="center">
   <a href="https://github.com/vishal88736?tab=repositories&amp;language=html">HTML</a> &nbsp; · &nbsp;
   <a href="https://github.com/vishal88736?tab=repositories&amp;language=javascript">JavaScript</a> &nbsp; · &nbsp;
@@ -12,8 +17,7 @@ I study **Data Science & AI at IIIT Naya Raipur**. I build tools that give peopl
   <a href="https://github.com/vishal88736?tab=repositories&amp;language=shell">Shell</a> &nbsp; · &nbsp;
   <a href="https://github.com/vishal88736?tab=repositories&amp;language=typescript">TypeScript</a>
 </p>
-
-<a href="https://github.com/search?q=author%3Avishal88736+is%3Apublic&amp;type=commits&amp;s=committer-date&amp;o=desc"><img src="assets/commits.svg" width="100%" alt="Weekly public commits over the last eight complete weeks. Open my public commit history."></a>
+</details>
 
 <details>
 <summary><strong>My toolkit</strong></summary>

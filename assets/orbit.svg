@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 310" width="1080" height="310">
 <title>Vishal Agrawal — AI systems and GPU computing</title>
 <defs>
-<radialGradient id="halo"><stop stop-color="#24282e"/><stop offset="1" stop-color="#060708"/></radialGradient>
-<linearGradient id="silver" x2="0.85" y2="0.5"><stop stop-color="#fff"/><stop offset=".48" stop-color="#a1a8b2"/><stop offset="1" stop-color="#555a60"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#163734"/><stop offset="1" stop-color="#060708"/></radialGradient>
+<linearGradient id="silver" x2="0.85" y2="0.5"><stop stop-color="#fff"/><stop offset=".48" stop-color="#adbebf"/><stop offset="1" stop-color="#555a60"/></linearGradient>
 <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#484c51"/></pattern>
 </defs>
 <style>@media (prefers-reduced-motion:no-preference){#orbit{animation:spin 60s linear infinite}}@keyframes spin{to{transform:rotate(360deg)}}</style>
@@ -123,9 +123,9 @@
 <ellipse rx="68" ry="29.71" transform="rotate(353.57) translate(74 0) rotate(33.11)"/>
 <ellipse rx="68" ry="31.82" transform="rotate(356.79) translate(74 0) rotate(38.97)"/>
 </g></g>
-<g font-family="monospace" font-size="18" fill="#bec3cb">
-<path d="M53 61l8 8-8 8m13 0h13" stroke="white" stroke-width="3" fill="none"/>
+<g font-family="monospace" font-size="18" fill="#72f3d0">
+<path d="M53 61l8 8-8 8m13 0h13" stroke="#72f3d0" stroke-width="3" fill="none"/>
 <text x="95" y="76" letter-spacing="2">@vishal88736</text>
 <text x="48" y="183" font-family="Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-4" fill="#fafafa">Vishal Agrawal</text>
-<text x="54" y="246" font-size="22">AI systems  /  GPU computing</text>
+<text x="54" y="246" fill="#ced3da" font-size="22">AI systems  /  GPU computing</text>
 </g></svg>

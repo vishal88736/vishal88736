@@ -6,23 +6,15 @@
   <a href="https://github.com/vishal88736?tab=repositories">All repositories ↗</a>
 </p>
 
-I build AI assistants that keep working after you close the app, tools that let you see what a model reads, and GPU kernels that make inference faster.
-
-I study **Data Science & AI at IIIT Naya Raipur** and have earned a **Kaggle bronze medal**.
+I study **Data Science & AI at IIIT Naya Raipur**. I build tools that give people control over AI assistants and write GPU kernels to run models on my laptop. I’ve also earned a **Kaggle bronze medal**.
 
 ## Selected work
 
-**[Loomy ↗](https://github.com/vishal88736/loomy)** &nbsp; · &nbsp; `Rivet Actors` `Next.js` `AWS`
-
-Give a personal assistant a task and close the app. Loomy keeps the work running in the background across connected apps.
-
-**[Qwen 3.5 kernels ↗](https://github.com/vishal88736/qwen35-gdn-cuda)** &nbsp; · &nbsp; `CUDA C++` `Triton`
-
-I wrote custom Gated DeltaNet kernels for Qwen3.5-0.8B and benchmarked quantized inference on an RTX 4050 laptop GPU with 6 GB of memory.
-
-**[Canopy ↗](https://github.com/vishal88736/context-harness)** &nbsp; · &nbsp; `TypeScript` `React` `SQLite`
-
-Choose which files a coding assistant can read, inspect the next request, and review the proposed edits before they reach disk.
+<p align="center">
+  <a href="https://github.com/vishal88736/loomy"><img src="assets/loomy.svg" width="244" alt="Loomy — Close the app. Loomy keeps working. Rivet Actors · AWS"></a>
+  <a href="https://github.com/vishal88736/qwen35-gdn-cuda"><img src="assets/qwen.svg" width="244" alt="Qwen 3.5 — Faster inference on a 6 GB laptop GPU. CUDA C++ · Triton"></a>
+  <a href="https://github.com/vishal88736/context-harness"><img src="assets/canopy.svg" width="244" alt="Canopy — Choose what your AI coding assistant sees. TypeScript · React"></a>
+</p>
 
 ## Explore
 
@@ -54,4 +46,4 @@ Choose which files a coding assistant can read, inspect the next request, and re
 
 ---
 
-<p align="center"><a href="https://github.com/vishal88736?tab=stars">What I’m following ↗</a> &nbsp; · &nbsp; <a href="https://github.com/vishal88736?tab=repositories">Browse my code ↗</a></p>
+<p align="center"><a href="https://github.com/vishal88736?tab=stars">Starred repositories ↗</a> &nbsp; · &nbsp; <a href="https://github.com/vishal88736?tab=repositories">Browse my code ↗</a></p>

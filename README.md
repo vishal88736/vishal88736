@@ -1,66 +1,72 @@
 <div align="center">
-
-<img src="./banner1.svg" width="100%" alt="Vishal Agrawal — AI Engineer" />
-
-<a href="https://github.com/vishal88736">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=C9A96E&center=true&vCenter=true&width=720&height=50&lines=Machine+Learning+Engineer;Generative+AI+Builder;Computer+Vision+Explorer;LLM+Engineering+Enthusiast;Turning+ideas+into+real+products" alt="Typing animation" />
-</a>
-
-<br/>
-
-[![Instagram](https://img.shields.io/badge/Instagram-0b0f1a?style=flat-square&logo=instagram&logoColor=c9a96e)](https://www.instagram.com/vishaal_0604/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b0f1a?style=flat-square&logo=linkedin&logoColor=c9a96e)](https://www.linkedin.com/in/vishal-agrawal-1ba44532b/)
-[![X](https://img.shields.io/badge/X-0b0f1a?style=flat-square&logo=x&logoColor=c9a96e)](https://x.com/vishal__0604)
-[![Email](https://img.shields.io/badge/Email-0b0f1a?style=flat-square&logo=gmail&logoColor=c9a96e)](mailto:agrawalvishal804@gmail.com)
-
+  <img src="./banner.svg" alt="Vishal Agrawal" width="100%" />
 </div>
 
-<br/>
-
-## ✦ About
-
-> *Turning ambitious AI ideas into real, working products.*
-
-|  |  |
-|:--|:--|
-| **Building** | Impactful AI products, from idea to deployment |
-| **Collaborating on** | Machine Learning · Generative AI · Computer Vision |
-| **Seeking help with** | Production-grade AI deployment and MLOps workflows |
-| **Learning** | Deep Learning · LLM Engineering · System Design |
-| **Ask me about** | Python · ML · Deep Learning · GenAI · DSA |
-
-<br/>
-
-## ✦ Toolkit
+<br />
 
 <div align="center">
-
-| | |
-|:--|:--|
-| **Languages** | ![C](https://img.shields.io/badge/C-1b2236?style=flat-square&logo=c&logoColor=c9a96e) ![C++](https://img.shields.io/badge/C++-1b2236?style=flat-square&logo=cplusplus&logoColor=c9a96e) ![Python](https://img.shields.io/badge/Python-1b2236?style=flat-square&logo=python&logoColor=c9a96e) ![JavaScript](https://img.shields.io/badge/JavaScript-1b2236?style=flat-square&logo=javascript&logoColor=c9a96e) ![HTML5](https://img.shields.io/badge/HTML5-1b2236?style=flat-square&logo=html5&logoColor=c9a96e) ![CSS3](https://img.shields.io/badge/CSS3-1b2236?style=flat-square&logo=css3&logoColor=c9a96e) |
-| **ML / DL** | ![PyTorch](https://img.shields.io/badge/PyTorch-1b2236?style=flat-square&logo=pytorch&logoColor=c9a96e) ![TensorFlow](https://img.shields.io/badge/TensorFlow-1b2236?style=flat-square&logo=tensorflow&logoColor=c9a96e) ![Keras](https://img.shields.io/badge/Keras-1b2236?style=flat-square&logo=keras&logoColor=c9a96e) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1b2236?style=flat-square&logo=scikitlearn&logoColor=c9a96e) |
-| **Data** | ![NumPy](https://img.shields.io/badge/NumPy-1b2236?style=flat-square&logo=numpy&logoColor=c9a96e) ![Pandas](https://img.shields.io/badge/Pandas-1b2236?style=flat-square&logo=pandas&logoColor=c9a96e) ![SciPy](https://img.shields.io/badge/SciPy-1b2236?style=flat-square&logo=scipy&logoColor=c9a96e) ![Matplotlib](https://img.shields.io/badge/Matplotlib-1b2236?style=flat-square&logo=plotly&logoColor=c9a96e) ![Plotly](https://img.shields.io/badge/Plotly-1b2236?style=flat-square&logo=plotly&logoColor=c9a96e) ![Power BI](https://img.shields.io/badge/Power_BI-1b2236?style=flat-square&logo=powerbi&logoColor=c9a96e) |
-| **Cloud / MLOps** | ![AWS](https://img.shields.io/badge/AWS-1b2236?style=flat-square&logo=amazonaws&logoColor=c9a96e) ![MLflow](https://img.shields.io/badge/MLflow-1b2236?style=flat-square&logo=mlflow&logoColor=c9a96e) |
-
+  <a href="mailto:agrawalvishal804@gmail.com">
+    <img src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=gmail&logoColor=f59e0b" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=f59e0b" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/YOUR-X-HANDLE">
+    <img src="https://img.shields.io/badge/X-18181b?style=flat-square&logo=x&logoColor=f59e0b" alt="X" />
+  </a>
+  <a href="https://www.kaggle.com/YOUR-KAGGLE">
+    <img src="https://img.shields.io/badge/Kaggle-18181b?style=flat-square&logo=kaggle&logoColor=f59e0b" alt="Kaggle" />
+  </a>
 </div>
 
-<br/>
+<br />
 
-## ✦ Activity
+Data Science & AI undergraduate at **IIIT Naya Raipur** focused on **GPU kernels**, **LLM inference & fine-tuning**, and **autonomous developer tooling**.
+
+- Optimizing CUDA & Triton kernels for linear-attention / Gated DeltaNet architectures on L4 GPUs
+- Building agentic automation, context harnesses, and deterministic AI workflows
+- Kaggle Bronze Medalist · AssemblyAI Voice Agent Hackathon Winner · 200+ competitive programming problems solved
+
+---
+
+### Selected Work
+
+| Project | Focus | Highlights |
+| :--- | :--- | :--- |
+| **Gated DeltaNet CUDA/Triton** | GPU Kernel Optimization | FlashAttention-2 tiling, fused W8A8/FP16 kernels, and value-dimension splitting on NVIDIA L4 (**5.47x** geomean speedup) |
+| **Loomy** | AI Workflow & MCP Platform | Natural-language-to-node automation hosted on AWS (EC2, Cognito, DynamoDB, CloudFront) with Google Workspace, Slack, Notion, and GitHub |
+| **[ShiftGuard](https://github.com/vishal88736/shiftguard-ufo)** | Autonomous Code Ops | Unattended night-shift code-fixing and SonarQube verification pipeline using isolated git worktrees |
+| **[Canopy](https://github.com/vishal88736/context-harness)** | Context-First AI Workspace | Explicit file context selection, live request/token inspector, diff review, and multi-provider model switching |
+| **Codrix.AI** | Codebase Intelligence | Multi-language repository analysis via tree-sitter AST knowledge graphs and Amazon Bedrock RAG |
+| **SurakshaDesk** | Fine-Tuned Triage LLM | 4-bit QLoRA fine-tune of Qwen2.5-3B-Instruct on 934 UPI fraud/dispute cases (**98.1%** all-field JSON accuracy on 6 GB VRAM) |
+
+---
+
+### Core Stack
+
+**Languages & Kernels**  
+![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=f59e0b)
+![C++](https://img.shields.io/badge/C++-18181b?style=flat-square&logo=cplusplus&logoColor=f59e0b)
+![CUDA](https://img.shields.io/badge/CUDA%20%2F%20Triton-18181b?style=flat-square&logo=nvidia&logoColor=f59e0b)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=f59e0b)
+
+**AI & Systems**  
+![PyTorch](https://img.shields.io/badge/PyTorch-18181b?style=flat-square&logo=pytorch&logoColor=f59e0b)
+![Hugging Face](https://img.shields.io/badge/Transformers-18181b?style=flat-square&logo=huggingface&logoColor=f59e0b)
+![LangChain](https://img.shields.io/badge/LangChain-18181b?style=flat-square&logo=langchain&logoColor=f59e0b)
+![OpenCV](https://img.shields.io/badge/OpenCV-18181b?style=flat-square&logo=opencv&logoColor=f59e0b)
+
+**Cloud & Infrastructure**  
+![AWS](https://img.shields.io/badge/AWS%20(EC2%20%C2%B7%20Bedrock%20%C2%B7%20DynamoDB)-18181b?style=flat-square&logoColor=f59e0b)
+![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=nextdotjs&logoColor=f59e0b)
+![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=f59e0b)
+![Linux](https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=f59e0b)
+
+---
+
+### Activity
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=vishal88736&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=c9a96e&icon_color=c9a96e&bg_color=0b0f1a" />
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=vishal88736&theme=tokyonight&hide_border=true&layout=compact&title_color=c9a96e&bg_color=0b0f1a" />
-
-<img height="170" src="https://streak-stats.demolab.com/?user=vishal88736&theme=tokyonight&hide_border=true&ring=c9a96e&fire=c9a96e&currStreakLabel=c9a96e&background=0b0f1a" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<sub>✦ &nbsp; Building the future with AI &nbsp; ✦</sub>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=vishal88736&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f59e0b&icon_color=f59e0b&text_color=e4e4e7&ring_color=f59e0b" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishal88736&layout=compact&hide_border=true&bg_color=0d1117&title_color=f59e0b&text_color=e4e4e7" height="165" alt="Top Languages" />
 </div>
